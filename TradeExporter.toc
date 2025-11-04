@@ -1,0 +1,8 @@
+TradeExporter.toc
+## Interface: 30300
+## Title: Trade Exporter
+## Notes: Export profession recipes to shareable format
+## Author: Taff
+## Version: 1.0
+## SavedVariables: TradeExporterDB
+TradeExporter.lua
